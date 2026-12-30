@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <!-- 
+      Set this to your BepInEx Plugins Directory 
+      It can be in a mod profile, just as long as
+      BIE has run at least once and created the
+      interop assemblies to reference for building
+    -->
+    <BepinDir>/path/to/bepinex</BepinDir>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "robyn",
+  "classifications": [
+    "BepInEx",
+    "Plugin",
+    "Mod"
+  ],
+  "identity": "com.github.RobynLlama.VietnamTemplate",
+  "name": "Vietnam War IL2CPP Plugin",
+  "shortName": "vietnammod",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "sourceName": "BepInExModTemplate",
+  "defaultName": "MyPlugin",
+  "symbols": {
+    "guid": {
+      "type": "parameter",
+      "displayName": "GUID",
+      "description": "The global identifier for your mod. Example: com.github.YourAccount.ModName",
+      "datatype": "text",
+      "replaces": "_Guid_",
+      "isRequired": "true"
+    }
+  }
+}
