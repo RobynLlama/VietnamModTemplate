@@ -1,7 +1,4 @@
 <Project>
-  <!-- Import our shared user configuration file -->
-  <Import Project="$(MSBuildThisFileDirectory)Config.Build.user.props" />
-
   <!-- Primary configuration for the project -->
   <PropertyGroup>
     <LangVersion>latest</LangVersion>

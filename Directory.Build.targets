@@ -14,18 +14,13 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
-
-  <Reference Include="$(BepinDir)/interop/*.dll">
-    <Private>false</Private>
-  </Reference>
-
-  <Reference Include="$(BepinDir)/unity-libs/UnityEngine*.dll">
-    <Private>false</Private>
-  </Reference>
   </ItemGroup>
 
   <!-- Modding dependencies -->
   <ItemGroup>
+    <PackageReference Include="Robyn.VietnamWarStubs" Version="0.62.0">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
     <PackageReference Include="UnityEngine.Modules" Version="2020.3.30">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
